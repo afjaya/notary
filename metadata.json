@@ -1,0 +1,6 @@
+{
+  "name": "Notary Office",
+  "description": "Premium Indonesian Notary & PPAT Services Website Template",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

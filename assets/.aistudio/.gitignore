@@ -1,0 +1,29 @@
+# Dependencies (Ukuran raksasa, Vercel yang akan install sendiri)
+node_modules/
+
+# Hasil Build (Vercel yang akan nge-build sendiri)
+dist/
+dist-ssr/
+build/
+*.local
+
+# Environment variables (Sifatnya rahasia, jangan ke-push ke GitHub)
+.env
+.env.local
+.env.*.local
+
+# Editor & System Files
+.vscode/
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
